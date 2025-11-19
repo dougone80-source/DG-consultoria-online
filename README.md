@@ -1,2 +1,2 @@
-# DG-consultoria-online
+consultoria-online
 Site profissional de consultoria online personalizada
